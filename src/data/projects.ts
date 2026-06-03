@@ -1,0 +1,58 @@
+import type { Project } from "@/types/portfolio";
+
+export const projects: Project[] = [
+  {
+    title: "Enterprise eCommerce Migration",
+    description: "Modernization of a production eCommerce platform from legacy PHP to a Next.js architecture.",
+    problem: "The platform needed better performance, maintainability and a frontend foundation ready for growth.",
+    solution: "Migrated key customer-facing flows to Next.js, introduced reusable components and improved caching with Redis and Nginx.",
+    impact: "Faster storefront experience, lower AWS consumption and a cleaner foundation for future product iterations.",
+    technologies: ["Next.js", "React", "PHP", "Redis", "Nginx", "AWS"],
+    status: "Professional",
+  },
+  {
+    title: "AI Customer Support Assistant",
+    description: "AI-assisted automation for repetitive support cases in a real eCommerce environment.",
+    problem: "Support teams were spending too much time on repeated questions and operational requests.",
+    solution: "Integrated the OpenAI API into support workflows to automate common cases while preserving escalation paths.",
+    impact: "Reduced support ticket load and improved response consistency for customer service operations.",
+    technologies: ["OpenAI API", "Node.js", "REST APIs", "Automation"],
+    status: "Private",
+  },
+  {
+    title: "Checkout Platform",
+    description: "End-to-end checkout flow with delivery logic, maps, coupons, payments and mobile-first UX.",
+    problem: "Checkout complexity was creating friction across delivery, payment and mobile purchase flows.",
+    solution: "Built structured steps for addresses, delivery slots, coupons and payments with robust state and error handling.",
+    impact: "More stable purchase journey with clearer UX for customers and fewer operational edge cases.",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Google Maps API", "Payments"],
+    status: "Case Study",
+  },
+  {
+    title: "Backoffice & Stock Management",
+    description: "Operational tools for orders, customers, delivery statuses, catalog sync and store stock control.",
+    problem: "Internal teams needed faster tools to manage operational data without slowing customer-facing work.",
+    solution: "Developed backoffice and manager modules focused on usability, data consistency and practical daily workflows.",
+    impact: "Improved internal productivity across order handling, merchandise intake and store-level stock visibility.",
+    technologies: ["React", "TypeScript", "SQL", "Backoffice", "Stock Management"],
+    status: "Professional",
+  },
+  {
+    title: "ERP / POS Optimization",
+    description: "Database and workflow improvements across Softland ERP and POS retail systems.",
+    problem: "Reporting and retail operations depended on slow SQL processes and legacy POS behavior.",
+    solution: "Optimized queries, stored procedures and billing flows while supporting online/offline POS behavior.",
+    impact: "Improved SQL performance and more reliable operational reporting for business teams.",
+    technologies: ["SQL Server", "Stored Procedures", "Softland ERP", "C#", "POS"],
+    status: "Professional",
+  },
+  {
+    title: "AFIP Billing Integration",
+    description: "Billing service integrations for business-critical invoicing workflows.",
+    problem: "Internal systems required reliable fiscal billing flows connected to AFIP services.",
+    solution: "Built backend services and integration logic to connect operational workflows with AFIP billing requirements.",
+    impact: "More dependable invoicing operations with clearer integration boundaries and maintainable backend code.",
+    technologies: ["Node.js", "AFIP", "REST APIs", "Webhooks", "JWT"],
+    status: "Private",
+  },
+];
